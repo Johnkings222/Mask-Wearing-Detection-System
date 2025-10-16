@@ -1,0 +1,35 @@
+# 人脸口罩检测系统 - 依赖包列表
+# Face Mask Detection System - Requirements
+
+# 核心依赖 (Core Dependencies)
+opencv-python>=4.5.0
+numpy>=1.19.0
+tensorflow>=2.6.0
+pillow>=8.0.0
+pygame>=2.0.0
+
+# 可选依赖 (Optional Dependencies)
+# 如果在 Windows 上安装 tensorflow 遇到问题，可以尝试：
+# tensorflow-cpu>=2.6.0  # CPU 版本，更容易安装
+
+# GUI 依赖 (tkinter 是 Python 标准库，通常无需额外安装)
+# tkinter is part of Python standard library, no need to install separately
+
+# 系统要求 (System Requirements)
+# Python >= 3.7
+# 推荐 Python 3.8 或 3.9
+
+# Windows 用户注意事项:
+# 1. 如果遇到 pip 安装问题，请确保使用管理员权限运行 cmd
+# 2. 建议使用 Anaconda 或 Miniconda 环境
+# 3. Visual C++ Redistributable 可能需要安装（OpenCV 依赖）
+
+# Linux 用户注意事项:
+# 1. 可能需要安装额外的系统包:
+#    sudo apt-get install python3-tk
+#    sudo apt-get install libsm6 libxext6 libxrender-dev
+#    sudo apt-get install portaudio19-dev python3-pyaudio
+
+# macOS 用户注意事项:
+# 1. 使用 brew 安装 portaudio:
+#    brew install portaudio
