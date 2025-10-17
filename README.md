@@ -151,9 +151,7 @@ pip install -i https://pypi.tuna.tsinghua.edu.cn/simple -r requirements.txt
 
 ## 许可证 | License
 
-本项目仅供学习和研究使用。
-
-This project is for educational and research purposes only.
+MIT License
 
 ---
 
